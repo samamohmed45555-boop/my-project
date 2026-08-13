@@ -1,0 +1,21 @@
+start
+attempts=0
+input username
+input password
+if username and password are correct
+then
+          output "login successful"
+else
+         attempts=attempts+1
+         output "incorrect password or user name "
+       if attempts=3 then
+            output "account locked"
+      else
+             input username
+             input password
+     end if
+end if
+end
+
+
+
